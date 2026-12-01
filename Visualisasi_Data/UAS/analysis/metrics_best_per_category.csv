@@ -1,0 +1,7 @@
+category,best_quality_model,best_quality_score,best_quality_acc_pct,best_acceptance_model,best_acceptance_pct,best_value_reliable_model,best_value_reliable_cost_per_acc_idr,best_value_reliable_quality,best_value_reliable_acc_pct,lowest_cost_per_acc_model,lowest_cost_per_acc_idr,lowest_cost_per_acc_pct
+AI & ML,Qwen3.8 27B,89.42,100.0,Qwen3.8 27B,100.0,DeepSeek V4 Flash 0731,6.06,82.58,91.67,Amazon Nova Micro 1.0,2.3,66.67
+Academic & Problem Solving,Google Gemini 2.5 Flash,94.25,100.0,Google Gemini 2.5 Flash,100.0,Amazon Nova Micro 1.0,1.37,85.08,83.33,GPT-6 Luna,1.28,33.33
+Creative,Grok 4.3,89.38,87.5,Google Gemini 2.5 Flash,100.0,Gemma 4 26B A4B,5.45,84.31,87.5,Amazon Nova Micro 1.0,2.56,56.25
+Everyday & Practical,Google Gemini 3.1 Flash Lite,87.9,100.0,Google Gemini 3.1 Flash Lite,100.0,Gemma 4 26B A4B,3.8,86.5,100.0,Amazon Nova Micro 1.0,2.09,50.0
+Research & Comparison,Xiaomi MiMo-V2.6-Flash,89.44,93.75,Xiaomi MiMo-V2.6-Flash,93.75,Xiaomi MiMo-V2.6-Flash,5.04,89.44,93.75,Amazon Nova Micro 1.0,2.49,50.0
+Software & Technical,Google Gemini 3.1 Flash Lite,90.79,91.67,Google Gemini 2.5 Flash,95.83,Qwen3-Coder-30B-A3B-Instruct,2.92,81.33,79.17,Amazon Nova Micro 1.0,2.42,62.5

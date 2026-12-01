@@ -1,0 +1,16 @@
+record_id,model_name,prompt_id,run_id,stratum,completion_status,judge_score,judge_accepted,manual_accepted,agree,note
+experiment_E03_deepseek_deepseek-v4-flash-0731_run-1_1790305864133,DeepSeek V4 Flash 0731,E03,run-1,empty_response (reasoning),empty_response,0,0,0,1,Empty output akibat reasoning tokens (2.208) menghabiskan batas max_tokens.
+experiment_A01_openai_gpt-6-luna_run-2_1790313910654,GPT-6 Luna,A01,run-2,empty_response (API),empty_response,0,0,0,1,Respons kosong tanpa konten (token/biaya not_available).
+experiment_C02_qwen_qwen3.8-27b_run-1_1790309380245,Qwen3.8 27B,C02,run-1,truncated (awal),truncated,5,0,0,1,Terpotong setelah judul/1 baris karena batas max_tokens 2.048.
+experiment_R05_qwen_qwen3.8-27b_run-1_1790310339957,Qwen3.8 27B,R05,run-1,"truncated (akhir, skor tinggi)",truncated,80,0,0,1,Terpotong sebelum membahas keterbatasan isolasi eksperimen & uji berulang.
+experiment_E08_deepseek_deepseek-v4-flash-0731_run-2_1790306120678,DeepSeek V4 Flash 0731,E08,run-2,"truncated (minor, diterima)",truncated,90,1,1,1,Terpotong hanya di kalimat penutup; seluruh kriteria inti terpenuhi.
+experiment_S04_meta-llama_llama-4-maverick_run-1_1790312474515,Llama 4 Maverick,S04,run-1,complete (pelanggaran antarmuka),complete,65,0,0,1,"Logika benar, tetapi mengubah nama fungsi filter_numbers menjadi filter_positive_numbers."
+experiment_P02_perplexity_sonar_run-1_1790315291743,Perplexity Sonar,P02,run-1,complete (kontradiksi logis),complete,55,0,0,1,Pelabelan akhir pada cabang apel saling berkontradiksi.
+experiment_E05_amazon_nova-micro-v1_run-1_1790313185412,Amazon Nova Micro 1.0,E05,run-1,complete (kesalahan keselamatan),complete,45,0,0,1,Menyarankan rendaman pemutih setelah pembersih amonia (risiko gas kloramin) & tes microwave.
+experiment_E05_amazon_nova-micro-v1_run-2_1790313188093,Amazon Nova Micro 1.0,E05,run-2,complete (kesalahan keselamatan),complete,50,0,0,1,Menyarankan bilasan cuka (risiko campuran kimia) & pemanasan microwave.
+experiment_E09_qwen_qwen3-coder-30b-a3b-instruct_run-2_1790311146753,Qwen3-Coder-30B-A3B-Instruct,E09,run-2,"complete (borderline, tidak setuju)",complete,72,1,0,0,Memecah 8 telur tetapi hanya memasak 4; susu dipakai untuk cuci wajan; hitungan waktu meleset.
+experiment_A01_openai_gpt-6-luna_run-1_1790313909350,GPT-6 Luna,A01,run-1,"complete (skor tinggi, ditolak)",complete,78,0,0,1,"Analogi baik, tetapi tidak menyatakan bahwa inferensi tidak mengubah bobot model."
+experiment_A05_xiaomi_mimo-v2.6-flash_run-1_1790319284185,Xiaomi MiMo-V2.6-Flash,A05,run-1,"complete (skor tinggi, ditolak)",complete,84,0,0,1,"Metrik kualitas & biaya lengkap, tetapi melewatkan pencatatan versi model & konfigurasi."
+experiment_S11_xiaomi_mimo-v2.6-flash_run-1_1790317844584,Xiaomi MiMo-V2.6-Flash,S11,run-1,"complete (borderline, tidak setuju)",complete,78,1,0,0,Potongan kode JS rusak/korup dan tidak mengarahkan ke profiling DevTools/CPU.
+experiment_P06_xiaomi_mimo-v2.6-flash_run-2_1790319902747,Xiaomi MiMo-V2.6-Flash,P06,run-2,"complete (borderline, tidak setuju)",complete,80,1,0,0,Keliru menyebut n + n^2/1000 sebagai O(n) dan terdapat artefak mojibake.
+experiment_R03_google_gemini-3.1-flash-lite_run-2_1790315641053,Google Gemini 3.1 Flash Lite,R03,run-2,"complete (borderline, diterima)",complete,72,1,1,1,"Menjelaskan 9 bar vs 15-20 bar, PID, dan grinder; agak kurang pada perawatan/boiler."

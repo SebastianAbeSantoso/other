@@ -1,0 +1,73 @@
+category,model_name,n_records,accepted_n,acceptance_rate_pct,mean_quality_all,mean_quality_non_empty,mean_cost_per_billed_req_idr,cost_per_accepted_idr,quality_per_idr,accepted_per_1000_idr
+AI & ML,Amazon Nova Micro 1.0,12,8,66.67,72.08,72.08,1.53,2.3,47.08,435.41
+AI & ML,DeepSeek V4 Flash 0731,12,11,91.67,82.58,90.09,5.56,6.06,14.86,164.93
+AI & ML,GPT-6 Luna,12,2,16.67,21.67,86.67,4.44,6.66,4.88,150.13
+AI & ML,Gemma 4 26B A4B,12,8,66.67,79.08,79.08,5.42,8.13,14.6,123.06
+AI & ML,Google Gemini 2.5 Flash,12,10,83.33,84.92,84.92,69.63,83.56,1.22,11.97
+AI & ML,Google Gemini 3.1 Flash Lite,12,9,75.0,78.25,78.25,23.51,31.34,3.33,31.91
+AI & ML,Grok 4.3,12,10,83.33,79.67,79.67,41.03,49.24,1.94,20.31
+AI & ML,Llama 4 Maverick,12,10,83.33,80.0,80.0,8.91,10.69,8.98,93.56
+AI & ML,Perplexity Sonar,12,10,83.33,84.25,84.25,97.67,117.2,0.86,8.53
+AI & ML,Qwen3-Coder-30B-A3B-Instruct,12,8,66.67,73.67,73.67,2.37,3.56,31.05,280.98
+AI & ML,Qwen3.8 27B,12,12,100.0,89.42,89.42,75.41,75.41,1.19,13.26
+AI & ML,Xiaomi MiMo-V2.6-Flash,12,9,75.0,84.25,84.25,4.72,6.3,17.83,158.73
+Academic & Problem Solving,Amazon Nova Micro 1.0,12,10,83.33,85.08,85.08,1.14,1.37,74.56,730.24
+Academic & Problem Solving,DeepSeek V4 Flash 0731,12,11,91.67,93.17,93.17,2.92,3.19,31.87,313.52
+Academic & Problem Solving,GPT-6 Luna,12,4,33.33,30.33,91.0,1.28,1.28,23.64,779.48
+Academic & Problem Solving,Gemma 4 26B A4B,12,10,83.33,91.92,91.92,3.25,3.9,28.3,256.53
+Academic & Problem Solving,Google Gemini 2.5 Flash,12,12,100.0,94.25,94.25,35.14,35.14,2.68,28.45
+Academic & Problem Solving,Google Gemini 3.1 Flash Lite,12,11,91.67,92.25,92.25,13.72,14.96,6.72,66.82
+Academic & Problem Solving,Grok 4.3,12,12,100.0,93.33,93.33,29.76,29.76,3.14,33.6
+Academic & Problem Solving,Llama 4 Maverick,12,12,100.0,90.58,90.58,6.28,6.28,14.43,159.27
+Academic & Problem Solving,Perplexity Sonar,12,9,75.0,87.5,87.5,94.79,126.39,0.92,7.91
+Academic & Problem Solving,Qwen3-Coder-30B-A3B-Instruct,12,9,75.0,87.83,87.83,1.83,2.44,47.99,409.82
+Academic & Problem Solving,Qwen3.8 27B,12,10,83.33,89.0,89.0,51.22,61.46,1.74,16.27
+Academic & Problem Solving,Xiaomi MiMo-V2.6-Flash,12,11,91.67,89.17,89.17,3.19,3.48,27.94,287.24
+Creative,Amazon Nova Micro 1.0,16,9,56.25,70.12,70.12,1.44,2.56,48.77,391.21
+Creative,DeepSeek V4 Flash 0731,16,12,75.0,70.12,86.31,8.66,11.54,8.1,86.63
+Creative,GPT-6 Luna,16,7,43.75,39.56,90.43,4.63,4.63,8.54,215.85
+Creative,Gemma 4 26B A4B,16,14,87.5,84.31,84.31,4.77,5.45,17.69,183.58
+Creative,Google Gemini 2.5 Flash,16,16,100.0,87.88,87.88,60.04,60.04,1.46,16.66
+Creative,Google Gemini 3.1 Flash Lite,16,15,93.75,88.25,88.25,22.26,23.74,3.96,42.12
+Creative,Grok 4.3,16,14,87.5,89.38,89.38,43.54,49.76,2.05,20.09
+Creative,Llama 4 Maverick,16,10,62.5,78.88,78.88,8.08,12.93,9.76,77.35
+Creative,Perplexity Sonar,16,14,87.5,86.12,86.12,96.75,110.58,0.89,9.04
+Creative,Qwen3-Coder-30B-A3B-Instruct,16,8,50.0,57.88,71.23,1.56,3.12,37.14,320.83
+Creative,Qwen3.8 27B,16,11,68.75,71.06,75.8,121.42,176.62,0.59,5.66
+Creative,Xiaomi MiMo-V2.6-Flash,16,14,87.5,88.81,88.81,4.91,5.61,18.1,178.29
+Everyday & Practical,Amazon Nova Micro 1.0,20,10,50.0,71.35,71.35,1.04,2.09,68.4,479.34
+Everyday & Practical,DeepSeek V4 Flash 0731,20,9,45.0,46.2,84.0,7.54,16.75,6.13,59.7
+Everyday & Practical,GPT-6 Luna,20,11,55.0,48.5,88.18,4.37,4.37,11.1,228.81
+Everyday & Practical,Gemma 4 26B A4B,20,20,100.0,86.5,86.5,3.8,3.8,22.75,263.06
+Everyday & Practical,Google Gemini 2.5 Flash,20,17,85.0,85.9,85.9,45.17,53.14,1.9,18.82
+Everyday & Practical,Google Gemini 3.1 Flash Lite,20,20,100.0,87.9,87.9,17.46,17.46,5.04,57.28
+Everyday & Practical,Grok 4.3,20,18,90.0,83.9,83.9,36.7,40.78,2.29,24.52
+Everyday & Practical,Llama 4 Maverick,20,16,80.0,82.05,82.05,5.66,7.07,14.5,141.38
+Everyday & Practical,Perplexity Sonar,20,20,100.0,87.45,87.45,96.73,96.73,0.9,10.34
+Everyday & Practical,Qwen3-Coder-30B-A3B-Instruct,20,5,25.0,51.85,69.13,1.34,5.37,38.59,186.09
+Everyday & Practical,Qwen3.8 27B,20,13,65.0,60.8,86.86,104.0,160.0,0.58,6.25
+Everyday & Practical,Xiaomi MiMo-V2.6-Flash,20,18,90.0,85.25,85.25,3.55,3.95,24.01,253.46
+Research & Comparison,Amazon Nova Micro 1.0,16,8,50.0,63.44,72.5,1.42,2.49,44.53,401.15
+Research & Comparison,DeepSeek V4 Flash 0731,16,13,81.25,85.12,85.12,5.1,6.28,16.69,159.28
+Research & Comparison,GPT-6 Luna,16,8,50.0,45.06,90.12,5.89,5.89,7.66,169.9
+Research & Comparison,Gemma 4 26B A4B,16,12,75.0,85.25,85.25,5.42,7.23,15.72,138.32
+Research & Comparison,Google Gemini 2.5 Flash,16,11,68.75,84.44,84.44,60.66,88.23,1.39,11.33
+Research & Comparison,Google Gemini 3.1 Flash Lite,16,14,87.5,84.25,84.25,23.66,27.04,3.56,36.99
+Research & Comparison,Grok 4.3,16,14,87.5,87.88,87.88,41.83,47.8,2.1,20.92
+Research & Comparison,Llama 4 Maverick,16,7,43.75,74.06,74.06,7.24,16.54,10.23,60.45
+Research & Comparison,Perplexity Sonar,16,12,75.0,83.5,83.5,98.03,130.7,0.85,7.65
+Research & Comparison,Qwen3-Coder-30B-A3B-Instruct,16,10,62.5,73.62,73.62,1.75,2.81,41.97,356.3
+Research & Comparison,Qwen3.8 27B,16,10,62.5,67.44,89.92,126.64,202.63,0.53,4.94
+Research & Comparison,Xiaomi MiMo-V2.6-Flash,16,15,93.75,89.44,89.44,4.73,5.04,18.92,198.36
+Software & Technical,Amazon Nova Micro 1.0,24,15,62.5,80.75,80.75,1.52,2.42,53.29,412.45
+Software & Technical,DeepSeek V4 Flash 0731,24,14,58.33,59.25,88.88,6.13,10.51,9.67,95.16
+Software & Technical,GPT-6 Luna,24,13,54.17,49.88,92.08,3.75,3.75,13.31,266.93
+Software & Technical,Gemma 4 26B A4B,24,22,91.67,89.71,89.71,4.37,4.76,20.54,209.92
+Software & Technical,Google Gemini 2.5 Flash,24,23,95.83,90.62,90.62,52.58,54.86,1.72,18.23
+Software & Technical,Google Gemini 3.1 Flash Lite,24,22,91.67,90.79,90.79,17.18,18.74,5.28,53.35
+Software & Technical,Grok 4.3,24,19,79.17,89.67,89.67,30.7,38.77,2.92,25.79
+Software & Technical,Llama 4 Maverick,24,17,70.83,84.46,84.46,8.17,11.53,10.34,86.74
+Software & Technical,Perplexity Sonar,24,21,87.5,88.0,88.0,95.11,108.7,0.93,9.2
+Software & Technical,Qwen3-Coder-30B-A3B-Instruct,24,19,79.17,81.33,88.73,2.31,2.92,35.24,343.0
+Software & Technical,Qwen3.8 27B,24,19,79.17,76.62,91.95,84.87,107.21,0.9,9.33
+Software & Technical,Xiaomi MiMo-V2.6-Flash,24,21,87.5,87.71,87.71,3.74,4.27,23.47,234.14

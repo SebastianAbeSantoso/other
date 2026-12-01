@@ -1,0 +1,7 @@
+category,n_prompts,n_records,complete_pct,empty_pct,truncated_pct,acceptance_rate_pct,mean_quality_all,mean_quality_non_empty,mean_cost_per_billed_req_idr,total_cost_idr,cost_per_accepted_idr,mean_output_tokens,median_latency_s
+Academic & Problem Solving,6,144,92.36,5.56,2.08,84.03,85.37,90.39,21.5,2924.03,24.17,511.3,3.94
+Software & Technical,12,288,88.89,8.68,2.43,78.12,80.73,88.41,26.75,7408.66,32.93,705.0,5.64
+Research & Comparison,8,192,90.62,7.29,2.08,69.79,76.96,83.01,33.34,6067.84,45.28,843.8,7.65
+Creative,8,192,83.85,8.33,7.81,75.0,76.03,82.94,32.83,6007.28,41.72,866.3,6.84
+AI & ML,6,144,89.58,6.94,3.47,74.31,75.82,81.48,29.94,4042.35,37.78,832.5,6.72
+Everyday & Practical,10,240,87.08,12.08,0.83,73.75,73.14,83.19,28.17,6507.96,36.77,704.0,6.08

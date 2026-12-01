@@ -1,0 +1,11 @@
+scope,x,y,n,spearman_rho,pearson_r
+record_numeric_tokens,output_tokens,quality_score,1144,-0.2366,-0.3498
+record_non_empty,output_tokens,quality_score,1098,-0.1809,-0.0965
+record_complete_only,output_tokens,quality_score,1062,-0.147,-0.0048
+record_numeric_tokens,output_tokens,latency_s,1144,0.6674,0.405
+record_non_empty,reasoning_tokens,quality_score,1098,0.1769,-0.0729
+model_level,mean_output_tokens,mean_quality_all,12,0.3678,0.232
+model_level,mean_output_tokens,mean_quality_non_empty,12,0.4729,0.4655
+model_level,mean_reasoning_tokens,mean_quality_all,12,-0.3359,-0.279
+model_level,mean_cost_per_billed_req_idr,mean_quality_all,12,0.3958,0.2684
+model_level,cost_per_accepted_idr,acceptance_rate_pct,12,0.5674,0.3442

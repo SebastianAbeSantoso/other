@@ -1,0 +1,2 @@
+total_records,unique_record_id,complete_count,empty_response_count,empty_response_score_zero_count,truncated_count,finish_reason_length_count,truncated_with_max_tokens_2048,non_empty_error_count,not_available_cost_tokens_count,not_available_ttft_count,mojibake_response_count,overall_accepted_count,overall_acceptance_rate_pct,overall_mean_quality_all,overall_mean_quality_non_empty,overall_total_cost_usd,overall_total_cost_idr,overall_cost_per_accepted_idr
+1200,1200,1062,102,102,36,72,36,0,56,102,148,908,75.67,77.82,85.05,1.843914,32958.11,36.3
