@@ -21,7 +21,7 @@ cases = [
     ("experiment_E09_qwen_qwen3-coder-30b-a3b-instruct_run-2_1790311146753", "complete (borderline, tidak setuju)", 0, "Memecah 8 telur tetapi hanya memasak 4; susu dipakai untuk cuci wajan; hitungan waktu meleset."),
     ("experiment_A01_openai_gpt-6-luna_run-1_1790313909350", "complete (skor tinggi, ditolak)", 0, "Analogi baik, tetapi tidak menyatakan bahwa inferensi tidak mengubah bobot model."),
     ("experiment_A05_xiaomi_mimo-v2.6-flash_run-1_1790319284185", "complete (skor tinggi, ditolak)", 0, "Metrik kualitas & biaya lengkap, tetapi melewatkan pencatatan versi model & konfigurasi."),
-    ("experiment_S11_xiaomi_mimo-v2.6-flash_run-1_1790317844584", "complete (borderline, tidak setuju)", 0, "Potongan kode JS rusak/korup dan tidak mengarahkan ke profiling DevTools/CPU."),
+    ("experiment_S11_xiaomi_mimo-v2.6-flash_run-1_1790317844584", "complete (borderline, ragu)", "ragu", "Potongan kode JS rusak/korup yang kemungkinan berasal dari artefak penyandian saat pengumpulan data."),
     ("experiment_P06_xiaomi_mimo-v2.6-flash_run-2_1790319902747", "complete (borderline, tidak setuju)", 0, "Keliru menyebut n + n^2/1000 sebagai O(n) dan terdapat artefak mojibake."),
     ("experiment_R03_google_gemini-3.1-flash-lite_run-2_1790315641053", "complete (borderline, diterima)", 1, "Menjelaskan 9 bar vs 15-20 bar, PID, dan grinder; agak kurang pada perawatan/boiler."),
 ]
@@ -29,7 +29,7 @@ cases = [
 rows = []
 for rid, stratum, manual_acc, note in cases:
     r = df[df["record_id"] == rid].iloc[0]
-    agree = int(int(r["accepted"]) == manual_acc)
+    agree = "" if manual_acc == "ragu" else int(int(r["accepted"]) == int(manual_acc))
     rows.append({
         "record_id": rid,
         "model_name": r["model_name"],
@@ -46,7 +46,9 @@ for rid, stratum, manual_acc, note in cases:
 
 mi_df = pd.DataFrame(rows)
 mi_df.to_csv(os.path.join(OUT_DIR, "manual_inspection.csv"), index=False)
-print(f"Saved {len(mi_df)} cases. Agreement: {mi_df['agree'].sum()}/{len(mi_df)} ({mi_df['agree'].mean()*100:.1f}%)")
+decided = mi_df[mi_df["manual_accepted"] != "ragu"]
+agr_sum = int(pd.to_numeric(decided["agree"]).sum())
+print(f"Saved {len(mi_df)} cases. Agreement (excl. ragu): {agr_sum}/{len(decided)} ({agr_sum/len(decided)*100:.1f}%)")
 print(mi_df[["model_name", "prompt_id", "run_id", "judge_score", "judge_accepted", "manual_accepted", "agree"]].to_string(index=False))
 
 # Check also category-level and mojibake-level extras
